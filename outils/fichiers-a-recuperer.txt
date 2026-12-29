@@ -1,0 +1,33 @@
+# Fichiers que GitHub va chercher automatiquement et ajouter au site
+# (programme : outils/recuperer_fichiers.py, lancé par .github/workflows/recuperer-fichiers.yml).
+#
+# Une ligne par fichier :
+#   adresse-source   chemin-dans-le-site   [largeur maximale]   [rognage en bas, en %]   [rognage à gauche, en %]   [qualité JPEG]
+# - Si le chemin se termine par .pdf et que la source est une image (affiche), elle est convertie en PDF A4.
+#   Plusieurs images séparées par « | » (sans espace) donnent un PDF de plusieurs pages.
+# - Pour une photo .jpg : la troisième colonne donne la largeur maximale, la quatrième et la cinquième
+#   (facultatives) la part retirée en bas et à gauche de la photo, la sixième (facultative) la qualité.
+# - Un fichier déjà présent dans le site n'est jamais téléchargé une deuxième fois.
+
+# ----- Photos (Wikimedia Commons) -----
+
+# Accueil : la place du bourg et l'église (Pymouss, CC BY-SA 4.0), rognée en bas
+# (les voitures garées et un passant sont ainsi hors de la photo)
+https://upload.wikimedia.org/wikipedia/commons/8/8c/Chanterelle_15_-centre-bourg_20200812-01.jpg  assets/images/bourg-de-chanterelle.jpg  1800  31.5
+
+# Accueil : la mairie (Pymouss, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/a/a9/Chanterelle_15_-_mairie_20200812.jpg  assets/images/mairie-de-chanterelle.jpg  1600
+
+# Accueil : la Rhue en amont du pont de la D 678 (Père Igor, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/b/b1/Rhue_Chanterelle_D678_amont.JPG  assets/images/rhue-a-chanterelle.jpg  1300  10  0  68
+
+# Page Découvrir : l'église Saint-Fabien (Pymouss, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/9/9b/Chanterelle_15_-_%C3%A9glise_Saint-Fabien_20200812-01.jpg  assets/images/eglise-saint-fabien.jpg  800
+
+# Page Découvrir : la Rhue en aval du pont de la D 678 (Père Igor, CC BY-SA 4.0)
+https://upload.wikimedia.org/wikipedia/commons/1/1a/Rhue_Chanterelle_D678_aval.JPG  assets/images/rhue-en-aval.jpg  800  12  0  76
+
+# ----- Avis de la mairie (Infos & Alertes) -----
+
+# 17 décembre 2026 : présentation du Conservatoire botanique national du Massif central
+https://panneau-pocket.s3.gra.perf.cloud.ovh.net/source/sign_pdf/15604971336b23809f472239.46819667-1797488799.pdf  documents/infos-alertes/2026-12-17-conservatoire-botanique-presentation.pdf

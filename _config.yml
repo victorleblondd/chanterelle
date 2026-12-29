@@ -1,0 +1,39 @@
+# Proposition de site internet pour la commune de Chanterelle (Cantal)
+# Publié avec GitHub Pages (Jekyll). Voir README.md pour la mise à jour.
+
+title: "Chanterelle"
+description: "Proposition de site internet pour la commune de Chanterelle (Cantal, 15190) : mairie, infos et alertes, vie pratique, vie locale et patrimoine."
+lang: fr-FR
+locale: fr_FR
+
+# Adresse du site. Avec un nom de domaine : url = "https://le-domaine.fr" et baseurl = "".
+url: "https://victorleblondd.github.io"
+baseurl: "/chanterelle"
+
+# Tant que la mairie n'a pas adopté le site :
+#   - bandeau « Proposition de site internet » en haut de chaque page ;
+#   - site non référencé par les moteurs de recherche (balise noindex) ;
+#   - mentions légales au nom de l'auteur de la proposition.
+# Une fois le site adopté par la commune : passer à false.
+# L'ancien site de la commune (chanterelle-cantal.fr) n'est plus en ligne au 29 décembre 2026 :
+# il n'y a donc pas de « site officiel actuel » à citer.
+proposition: true
+
+timezone: Europe/Paris
+encoding: utf-8
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: page
+
+exclude:
+  - README.md
+  - LICENSE
+  - Gemfile
+  - Gemfile.lock
+  - node_modules
+  - vendor
+  - outils

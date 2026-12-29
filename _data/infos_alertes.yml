@@ -1,0 +1,120 @@
+# =====================================================================
+#  INFOS & ALERTES DE LA MAIRIE
+#  La publication la plus récente se place TOUT EN HAUT de la liste.
+#
+#  Ajouter un avis en PDF :
+#    1. Déposer le fichier PDF dans le dossier  documents/infos-alertes/
+#       Nom conseillé : AAAA-MM-JJ-sujet-court.pdf  (sans accents ni espaces)
+#       (ou ajouter son adresse dans outils/fichiers-a-recuperer.txt : voir README.md)
+#    2. Copier le modèle ci-dessous tout en haut de la liste, puis le remplir.
+#
+#  - date: "AAAA-MM-JJ"               date de l'avis
+#    heure: "HH:MM"                   facultatif
+#    type: alerte                     alerte (rouge) ou info
+#    theme: eau                       eau, travaux, vie (services et vie locale)
+#    titre: "Titre de l'avis"
+#    resume: "Une ou deux phrases qui disent l'essentiel."
+#    pdf: "AAAA-MM-JJ-sujet-court.pdf"    facultatif : nom exact du fichier déposé
+#    bandeau_jusquau: "AAAA-MM-JJ"    facultatif : bandeau rouge sur l'accueil
+#                                     jusqu'à cette date incluse (alertes)
+#    lien: "/conseil-municipal/"      facultatif : page du site à ouvrir
+#    lien_texte: "Texte du lien"      (avec « lien »)
+#    texte: |                         le texte complet de l'avis, en HTML simple
+#      <p>…</p>
+#
+#  Le champ « texte » est indispensable quand l'avis est une affiche (image ou PDF scanné) :
+#  il reprend toutes ses informations, pour les personnes qui ne peuvent pas lire l'image.
+# =====================================================================
+
+- date: "2026-12-17"
+  type: info
+  theme: vie
+  titre: "Mairie fermée pour les congés de fin d'année"
+  resume: "La mairie est fermée du 21 décembre 2026 au 4 janvier 2027. Elle rouvre le jeudi 7 janvier 2027."
+  lien: "/mairie/#contact"
+  lien_texte: "Horaires et coordonnées de la mairie"
+  texte: |
+    <p>La mairie est fermée pour congés annuels <strong>du 21&nbsp;décembre&nbsp;2026 au 4&nbsp;janvier&nbsp;2027</strong>.</p>
+    <p><strong>Réouverture le jeudi 7&nbsp;janvier&nbsp;2027.</strong></p>
+    <p>Le secrétariat est ouvert au public le jeudi, de 8&nbsp;h&nbsp;30 à 12&nbsp;h et de 13&nbsp;h&nbsp;30 à 17&nbsp;h.</p>
+
+- date: "2026-12-17"
+  type: info
+  theme: vie
+  titre: "France Services et les services du Pays Gentiane ont déménagé"
+  resume: "Depuis le 17 décembre, la communauté de communes accueille le public au 3 place Charles-de-Gaulle, à Riom-ès-Montagnes, dans son nouveau Pôle intercommunal des services et de la famille."
+  lien: "/mairie/#france-services"
+  lien_texte: "France Services près de Chanterelle"
+  texte: |
+    <p>La communauté de communes du Pays Gentiane est installée dans de nouveaux locaux, au <strong>3&nbsp;place Charles-de-Gaulle, 15400&nbsp;Riom-ès-Montagnes</strong>. Le Pôle intercommunal des services et de la famille (PISF) y accueille le public depuis le jeudi 17&nbsp;décembre&nbsp;2026.</p>
+    <p>Ce bâtiment réunit plusieurs services de proximité&nbsp;:</p>
+    <ul>
+      <li>France Services et la conseillère numérique&nbsp;;</li>
+      <li>le Relais petite enfance (RPE)&nbsp;;</li>
+      <li>l'accueil de loisirs sans hébergement (ALSH)&nbsp;;</li>
+      <li>les services administratifs&nbsp;;</li>
+      <li>le CLIC du Haut-Cantal.</li>
+    </ul>
+    <p>Les numéros de téléphone et les adresses électroniques ne changent pas, les horaires non plus&nbsp;:</p>
+    <ul>
+      <li><strong>du lundi au jeudi</strong>&nbsp;: de 9&nbsp;h à 12&nbsp;h et de 14&nbsp;h à 17&nbsp;h&nbsp;;</li>
+      <li><strong>le vendredi</strong>&nbsp;: de 9&nbsp;h à 12&nbsp;h.</li>
+    </ul>
+
+- date: "2026-12-17"
+  type: info
+  theme: vie
+  titre: "Conservatoire botanique : des relevés sur les terrains privés non clos"
+  resume: "Un arrêté préfectoral autorise le personnel du Conservatoire botanique national du Massif central à entrer sur les propriétés privées non closes pour ses inventaires, jusqu'au 18 décembre 2035."
+  pdf: "2026-12-17-conservatoire-botanique-presentation.pdf"
+  lien: "/affichage-legal/"
+  lien_texte: "L'arrêté préfectoral, dans l'affichage légal"
+  texte: |
+    <p>Cette année, le Conservatoire botanique national du Massif central intervient sur la commune. Un arrêté préfectoral du 20&nbsp;octobre&nbsp;2026 l'autorise à effectuer des prospections sur des terrains privés non clos.</p>
+    <p><strong>Ce que prévoit l'arrêté</strong></p>
+    <ul>
+      <li>Les terrains physiquement clos, les bâtiments et leurs abords privatifs ne sont pas concernés.</li>
+      <li>Chaque agent porte sur lui une copie de l'arrêté et un ordre de mission à son nom, à présenter à toute demande.</li>
+      <li>Les propriétaires ou les exploitants concernés sont informés avant les prospections.</li>
+      <li>Les agents respectent les biens et les propriétés traversés&nbsp;; d'éventuels dommages seraient à la charge de l'administration.</li>
+      <li>Les propriétaires ne peuvent pas s'opposer au passage des agents.</li>
+    </ul>
+    <p><strong>Qui est le Conservatoire botanique&nbsp;?</strong></p>
+    <p>Créé en 1998, cet établissement public compte cinq membres&nbsp;: la Région Auvergne-Rhône-Alpes, le Département de la Haute-Loire, le Parc naturel régional Livradois-Forez, le Syndicat mixte d'aménagement territorial du Haut-Allier et la communauté de communes des Rives du Haut-Allier. Il étudie la flore sauvage, les mousses, les champignons, les lichens, les algues, la végétation et les plantes utilisées par l'homme.</p>
+    <p><strong>Ses cinq missions d'intérêt général</strong></p>
+    <ul>
+      <li>développer et améliorer les connaissances&nbsp;;</li>
+      <li>gérer les données et les faire connaître&nbsp;;</li>
+      <li>contribuer à la protection des espèces et à la restauration des milieux&nbsp;;</li>
+      <li>apporter une expertise scientifique et technique&nbsp;;</li>
+      <li>informer, sensibiliser et mobiliser.</li>
+    </ul>
+    <p><strong>Où&nbsp;?</strong> Dans dix départements, sur 57&nbsp;000&nbsp;km²&nbsp;: Allier, Ardèche, Cantal, Haute-Loire, Loire, Puy-de-Dôme et Rhône&nbsp;; Corrèze, Creuse et Haute-Vienne.</p>
+    <p><strong>Pour quoi faire&nbsp;?</strong> Quelques exemples de ses travaux&nbsp;:</p>
+    <ul>
+      <li>la carte de la végétation de l'Ardèche, dans le cadre du programme national CarHab&nbsp;;</li>
+      <li>l'étude de la flore des bords de la Loire et de l'Allier&nbsp;;</li>
+      <li>l'appui aux animateurs des sites Natura&nbsp;2000&nbsp;;</li>
+      <li>l'inventaire d'espèces végétales mal connues ou menacées, comme l'alysson du Rhône et l'épipactis du Rhône&nbsp;;</li>
+      <li>un observatoire des prairies naturelles et des journées techniques avec les agriculteurs&nbsp;;</li>
+      <li>des inventaires de forêts anciennes, de mousses et d'espaces naturels préservés.</li>
+    </ul>
+    <p>Plus d'informations sur <a href="https://www.cbnmc.fr" rel="noopener">cbnmc.fr</a>.</p>
+
+- date: "2026-12-03"
+  type: info
+  theme: vie
+  titre: "Relais petite enfance : le programme de décembre 2026"
+  resume: "Éveil musical, lecture, spectacle, yoga : les rendez-vous de décembre du Relais petite enfance du Pays Gentiane. Les ateliers sont gratuits, sur inscription."
+  lien: "/vie-pratique/#ecole"
+  lien_texte: "École, collège et petite enfance"
+  texte: |
+    <p>Le Relais petite enfance (RPE) s'installe dans le nouveau Pôle intercommunal des services et de la famille. En raison de ce déménagement, il n'y a pas d'atelier du 7 au 11&nbsp;décembre.</p>
+    <ul>
+      <li><strong>Mardi 1<sup>er</sup>&nbsp;décembre</strong>&nbsp;: éveil musical.</li>
+      <li><strong>Jeudi 3&nbsp;décembre</strong>&nbsp;: éveil à la lecture, à la bibliothèque de Riom-ès-Montagnes.</li>
+      <li><strong>Lundi 14&nbsp;décembre, 10&nbsp;h</strong>&nbsp;: «&nbsp;Toc toc toc&nbsp;», spectacle petite enfance de la saison culturelle du Pays Gentiane, dans la salle sous la mairie de Riom-ès-Montagnes. Réservations au <a href="tel:+33641971855">06&nbsp;41&nbsp;97&nbsp;18&nbsp;55</a>.</li>
+      <li><strong>Jeudi 17&nbsp;décembre</strong>&nbsp;: yoga et petit goûter de Noël.</li>
+    </ul>
+    <p>Les ateliers d'éveil sont gratuits. Ils s'adressent aux enfants de moins de 6&nbsp;ans, accompagnés d'un adulte, de 10&nbsp;h à 11&nbsp;h&nbsp;30&nbsp;: le mardi et le jeudi à Riom-ès-Montagnes, le lundi à Condat. <strong>L'inscription est obligatoire.</strong></p>
+    <p>Contact&nbsp;: Relais petite enfance du Pays Gentiane, 3&nbsp;place Charles-de-Gaulle, 15400&nbsp;Riom-ès-Montagnes, <a href="tel:+33640410642">06&nbsp;40&nbsp;41&nbsp;06&nbsp;42</a>, <a href="mailto:rpe@pays-gentiane.com">rpe@<wbr>pays-gentiane.com</a>.</p>

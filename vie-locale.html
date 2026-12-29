@@ -1,0 +1,83 @@
+---
+title: "Vie locale"
+permalink: /vie-locale/
+chapo: "Les rendez-vous, les associations, la salle des fêtes et les services les plus proches."
+description: "Vie locale à Chanterelle : les prochains rendez-vous, le comité des fêtes, l'Association Albert Monier, Les Baccarets, la chasse, la salle des fêtes et les commerces et services de Condat."
+---
+{%- assign m = site.data.mairie -%}
+<nav class="sommaire" aria-label="Sur cette page">
+  <ul>
+    <li><a href="#agenda">Rendez-vous</a></li>
+    <li><a href="#associations">Associations</a></li>
+    <li><a href="#salle">Salle des fêtes</a></li>
+    <li><a href="#commerces">Commerces et services</a></li>
+  </ul>
+</nav>
+
+<section class="bloc" id="agenda" aria-labelledby="titre-agenda">
+  <h2 id="titre-agenda" class="titre-decore">Les prochains rendez-vous</h2>
+  <p class="bloc-intro">Les rendez-vous de la commune et des associations. Vous organisez un événement à Chanterelle&nbsp;? Faites-le savoir à la mairie.</p>
+  {% include agenda.html %}
+</section>
+
+<section class="bloc" id="associations" aria-labelledby="titre-associations">
+  <h2 id="titre-associations" class="titre-decore">Les associations</h2>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>Le comité des fêtes de Chanterelle</h3>
+      <p>Créé en 2019, il anime la commune et rassemble ses habitants&nbsp;: repas, bals, concours de pétanque…</p>
+    </div>
+    <div class="panneau">
+      <h3>L'Association Albert Monier</h3>
+      <p>Fondée en 1999 par des amis et des admirateurs du photographe, l'association fait vivre sa mémoire et son œuvre&nbsp;: expositions, rencontres, conférences et publications.</p>
+      <p><a class="lien-fleche" href="{{ '/decouvrir/' | relative_url }}#albert-monier">Albert Monier et ses expositions{% include icone.html nom="fleche" %}</a></p>
+      <p><a class="lien-fleche" href="https://albertmonier.blogspot.com/" rel="noopener">Le site de l'association{% include icone.html nom="externe" %}</a></p>
+    </div>
+    <div class="panneau">
+      <h3>Les Baccarets</h3>
+      <p>Cette association, déclarée en mai&nbsp;2026, veut mettre en valeur le cadre de vie du hameau du Bac.</p>
+    </div>
+    <div class="panneau">
+      <h3>L'association communale de chasse agréée</h3>
+      <p>Elle organise la chasse sur le territoire de la commune.</p>
+    </div>
+  </div>
+  <div class="panneau panneau--info bloc-suite">
+    <h3>Contacter une association</h3>
+    <p>Les associations sont joignables par l'intermédiaire de la mairie, au <a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a> ou à <a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a>. Les associations qui souhaitent présenter leurs activités et leurs rendez-vous sur ce site peuvent s'adresser à la mairie.</p>
+  </div>
+</section>
+
+<section class="bloc" id="salle" aria-labelledby="titre-salle">
+  <h2 id="titre-salle" class="titre-decore">La salle des fêtes</h2>
+  <div class="grille-asymetrique">
+    <div>
+      <p>La salle des fêtes de Chanterelle peut accueillir jusqu'à 80&nbsp;personnes, pour un repas de famille, une réunion ou une fête. Des photographies d'Albert Monier y sont exposées.</p>
+      <p>Disponibilités, tarifs et conditions de location&nbsp;: adressez-vous à la mairie.</p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Réserver la salle</h3>
+      <div class="coordonnees">
+        <p>{% include icone.html nom="telephone" %}<a href="tel:{{ m.telephone_lien }}">{{ m.telephone }}</a></p>
+        <p>{% include icone.html nom="email" %}<a href="mailto:{{ m.email }}">{{ m.email | replace: "@", "@<wbr>" }}</a></p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="bloc" id="commerces" aria-labelledby="titre-commerces">
+  <h2 id="titre-commerces" class="titre-decore">Commerces et services</h2>
+  <div class="grille-2">
+    <div class="panneau">
+      <h3>À Condat, la commune voisine</h3>
+      <p>Commerces, pharmacie, maison de santé, bureau de poste et France Services, gendarmerie, école, collège et déchetterie se trouvent à Condat.</p>
+      <p><a class="lien-fleche" href="{{ '/vie-pratique/' | relative_url }}">Vie pratique{% include icone.html nom="fleche" %}</a></p>
+      <p><a class="lien-fleche" href="{{ '/mairie/' | relative_url }}#france-services">France Services{% include icone.html nom="fleche" %}</a></p>
+    </div>
+    <div class="panneau panneau--info">
+      <h3>Vous avez une activité à Chanterelle&nbsp;?</h3>
+      <p>Vente à la ferme, artisanat, services&nbsp;: vous souhaitez figurer sur ce site&nbsp;? Contactez la mairie.</p>
+      <p>Pour dormir sur la commune, voyez les <a href="{{ '/decouvrir/' | relative_url }}#sejour">gîtes et les chambres d'hôtes</a>.</p>
+    </div>
+  </div>
+</section>

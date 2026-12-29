@@ -1,0 +1,35 @@
+# Coordonnées et horaires de la mairie — utilisés dans l'en-tête, le pied de page et les pages.
+# Modifier ici une seule fois : tout le site se met à jour.
+#
+# Horaires : fiche « Infos pratiques » de la mairie, modifiée le 29 octobre 2026 (jeudi).
+# L'annuaire Service-Public (fiche modifiée le 26 octobre 2026) indique encore « mercredi, 9 h – 17 h » :
+# à faire corriger par la mairie. La réouverture annoncée pour le jeudi 7 janvier 2027 confirme le jeudi.
+# Adresse : Service-Public, page Facebook de la mairie et base nationale des intercommunalités (Banatic).
+
+nom: "Mairie de Chanterelle"
+adresse_ligne1: "1 route de Condat"
+adresse_ligne2: "15190 Chanterelle"
+telephone: "04 71 78 57 90"
+telephone_lien: "+33471785790"
+email: "mairie-chanterelle@wanadoo.fr"
+facebook: "https://www.facebook.com/p/Mairie-de-Chanterelle-61572042150021/"
+
+# Horaires d'ouverture du secrétariat de mairie
+horaires_court: "le jeudi, de 8 h 30 à 12 h et de 13 h 30 à 17 h"
+horaires_note: "Fermée les autres jours de la semaine."
+horaires:
+  - jour: Lundi
+    ferme: true
+  - jour: Mardi
+    ferme: true
+  - jour: Mercredi
+    ferme: true
+  - jour: Jeudi
+    matin: "8 h 30 – 12 h"
+    apres_midi: "13 h 30 – 17 h"
+  - jour: Vendredi
+    ferme: true
+  - jour: Samedi
+    ferme: true
+  - jour: Dimanche
+    ferme: true

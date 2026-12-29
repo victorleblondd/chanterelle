@@ -1,0 +1,38 @@
+# Conseil municipal élu le 15 mars 2026 (sept conseillers).
+# Source : Répertoire national des élus (ministère de l'Intérieur), version du 20 novembre 2026.
+# Le répertoire donne les noms en majuscules, sans accents : orthographe à confirmer avec la mairie
+# (deux familles aux noms proches : « Vaisseyre » et « Veisseyre »).
+
+election: "15 mars 2026"
+installation: "22 mars 2026"
+
+maire:
+  nom: "Virginie Minet"
+  fonction: "Maire"
+
+adjoints:
+  - nom: "Alexia Pepin"
+    fonction: "1re adjointe"
+
+# Ordre alphabétique
+conseillers:
+  - "William Floret"
+  - "Stéphanie Lieuchy"
+  - "Damien Mazeyrat"
+  - "Stéphane Vaisseyre"
+  - "Jeanine Veisseyre"
+
+# Déléguée de la commune au conseil de la communauté de communes du Pays Gentiane
+# (Répertoire national des élus, conseillers communautaires)
+conseiller_communautaire: "Virginie Minet"
+
+# Les séances du conseil municipal (la plus récente en haut), à partir des avis de la mairie.
+# Aucune séance n'a encore été annoncée : la liste est vide ([]).
+#
+# Modèle (remplacer la ligne [] par une ou plusieurs séances) :
+#   - date: "AAAA-MM-JJ"
+#     quand: "Vendredi 15 janvier 2027 à 18 h"
+#     ordre_du_jour:
+#       - "Premier point"
+#       - "Deuxième point"
+seances: []
