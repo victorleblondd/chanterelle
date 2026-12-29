@@ -34,6 +34,7 @@ Aucune installation n'est nécessaire.
 - **Monument à saint Christophe** : emplacement exact, et lien avec la croix du même nom.
 - **Associations actives** : le site cite les associations sans dissolution connue (comité des fêtes, Association Albert Monier, Les Baccarets, chasse). Non citées, à vérifier : l'association du communal de Labro (1993), La Pétanque des gars du Bac (1987), le groupement d'employeurs agricoles du Cézallier (2013).
 - **Commerces et producteurs** : aucun n'est cité, faute de source récente (l'hôtel-restaurant du bourg est fermé d'après le répertoire Sirene ; Lou Vidalou, à Parpaleix, est à confirmer).
+- **Hébergements** : le gîte à la ferme n° 795 de Gîtes de France n'est pas cité, car sa fiche n'est plus accessible au 29 décembre 2026. Est-il toujours en location ?
 - Les jours de collecte des ordures ménagères, l'école et le collège de rattachement.
 
 ## Ajouter un avis « Infos & Alertes »
