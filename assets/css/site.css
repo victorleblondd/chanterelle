@@ -140,9 +140,9 @@ time { font-variant-numeric: tabular-nums; }
 .bouton--pdf:hover { border-color: var(--accent); background: var(--accent-pale); color: var(--accent); }
 .bouton--pdf .icone { color: var(--alerte); }
 
-.lien-fleche { display: inline-flex; align-items: center; gap: .4em; font-weight: 700; text-decoration: none; }
+.lien-fleche { font-weight: 700; text-decoration: none; }
 .lien-fleche:hover { text-decoration: underline; }
-.lien-fleche .icone { transition: transform .15s; }
+.lien-fleche .icone { margin-left: .4em; transition: transform .15s; }
 .lien-fleche:hover .icone { transform: translateX(3px); }
 .icone--retournee { transform: rotate(180deg); }
 
@@ -241,7 +241,8 @@ time { font-variant-numeric: tabular-nums; }
 .heros::before {
   content: ""; z-index: -1;
   background:
-    linear-gradient(90deg, rgba(20, 19, 17, .80) 0%, rgba(20, 19, 17, .54) 30%, rgba(20, 19, 17, .30) 50%, rgba(20, 19, 17, 0) 76%),
+    linear-gradient(90deg, rgba(20, 19, 17, .80) 0%, rgba(20, 19, 17, .62) calc(50% - 260px), rgba(20, 19, 17, .55) calc(50% + 50px),
+      rgba(20, 19, 17, .48) calc(50% + 120px), rgba(20, 19, 17, .34) calc(50% + 200px), rgba(20, 19, 17, .18) calc(50% + 290px), rgba(20, 19, 17, .06) calc(50% + 380px), rgba(20, 19, 17, 0) calc(50% + 460px)),
     linear-gradient(0deg, rgba(20, 19, 17, .66) 0%, rgba(20, 19, 17, 0) 62%);
 }
 /* Chaque photo a son cadrage et, si besoin, un voile de plus (--voile) sous le texte */
@@ -250,15 +251,17 @@ time { font-variant-numeric: tabular-nums; }
   opacity: 0; transition: opacity 1.2s ease-in-out;
 }
 .heros-diapo--active { opacity: 1; }
-.heros-diapo--bourg { background-size: auto, 125% auto; background-position: 0 0, 0 35%; }
+.heros-diapo--bourg { background-size: auto, 125% auto; background-position: 0 0, 0 24%; }
 .heros-diapo--mairie { background-position: center 40%; }
 .heros-diapo--rhue { background-position: center 48%; }
-/* Tablettes : le texte occupe presque toute la largeur, le voile est renforcé pour garder le contraste */
+@media (max-width: 1023px) { .heros-diapo--bourg { background-size: auto, cover; } } /* sinon la photo ne couvre plus toute la hauteur */
+/* Le voile reste dense jusqu'au bout des lignes de texte (contraste de 4,5:1 au moins, même sur un nuage), puis s'efface */
 @media (min-width: 701px) and (max-width: 1179px) {
   .heros::before {
     background:
-      linear-gradient(90deg, rgba(20, 19, 17, .82) 0%, rgba(20, 19, 17, .56) 40%, rgba(20, 19, 17, .34) 75%, rgba(20, 19, 17, .10) 100%),
-      linear-gradient(0deg, rgba(20, 19, 17, .72) 0%, rgba(20, 19, 17, 0) 70%);
+      linear-gradient(90deg, rgba(20, 19, 17, .80) 0, rgba(20, 19, 17, .62) 320px, rgba(20, 19, 17, .55) 640px,
+        rgba(20, 19, 17, .48) 710px, rgba(20, 19, 17, .34) 790px, rgba(20, 19, 17, .18) 880px, rgba(20, 19, 17, .06) 970px, rgba(20, 19, 17, 0) 1050px),
+      linear-gradient(0deg, rgba(20, 19, 17, .66) 0%, rgba(20, 19, 17, 0) 62%);
   }
 }
 .heros > .conteneur { width: 100%; }
@@ -266,7 +269,7 @@ time { font-variant-numeric: tabular-nums; }
 .heros h1 { font-size: clamp(2.1rem, 1.4rem + 3.2vw, 3.6rem); line-height: 1.05; margin-bottom: .35em; color: #fff; text-shadow: 0 2px 18px rgba(0, 0, 0, .25); }
 .heros h1 .nom-commune { display: block; color: var(--touche-claire); }
 @media (min-width: 420px) { .heros h1 .nom-commune { white-space: nowrap; } }
-.heros p { font-size: clamp(1.05rem, .95rem + .5vw, 1.3rem); color: rgba(255, 255, 255, .94); max-width: 46ch; margin-bottom: 0; text-shadow: 0 1px 12px rgba(0, 0, 0, .3); }
+.heros p { font-size: clamp(1.05rem, .95rem + .5vw, 1.3rem); color: #fff; max-width: 46ch; margin-bottom: 0; text-shadow: 0 1px 12px rgba(0, 0, 0, .3); }
 .heros-chiffres { list-style: none; margin: 26px 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 10px; }
 .heros-chiffres li { margin: 0; display: flex; flex-direction: column; gap: 2px; padding: 10px 16px; border-radius: 12px; background: rgba(20, 19, 17, .66); border: 1px solid rgba(255, 255, 255, .18); }
 .heros-chiffre { font-family: var(--police-titre); font-size: 1.5rem; font-weight: 700; line-height: 1.1; color: var(--touche-claire); white-space: nowrap; }
@@ -313,6 +316,7 @@ time { font-variant-numeric: tabular-nums; }
 /* ---------- Photos (page Découvrir) ---------- */
 .photo { margin: 0; }
 .photo img { width: 100%; height: auto; border-radius: var(--rayon); box-shadow: var(--ombre); background: var(--surface-2); }
+.photo--paysage img { aspect-ratio: 4 / 3; object-fit: cover; object-position: center 45%; }
 .photo figcaption { margin-top: 8px; font-size: .86rem; line-height: 1.45; color: var(--encre-3); }
 
 /* ---------- Accès rapides ---------- */
@@ -359,6 +363,7 @@ time { font-variant-numeric: tabular-nums; }
 .section--sombre .lien-fleche .icone { color: #FFCE6B; }
 .monier { display: grid; grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); gap: 32px 64px; align-items: center; }
 .monier p { max-width: 62ch; }
+.monier-surnom { display: block; color: #FFCE6B; }
 .monier > div > :last-child { margin-bottom: 0; }
 .monier-chiffres { list-style: none; margin: 0; padding: 0; border-top: 1px solid rgba(255, 255, 255, .22); }
 .monier-chiffres li { margin: 0; padding: 14px 0; border-bottom: 1px solid rgba(255, 255, 255, .22); display: grid; gap: 2px; }
@@ -511,6 +516,7 @@ time { font-variant-numeric: tabular-nums; }
 .sommaire a { display: inline-block; padding: 7px 14px; border-radius: 999px; background: var(--surface); border: 1px solid var(--ligne); color: var(--encre); font-weight: 600; font-size: .95rem; text-decoration: none; }
 .sommaire a:hover { border-color: var(--accent); color: var(--accent); }
 .frise { list-style: none; margin: 0 0 1rem; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 16px; }
+.frise--trois { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); }
 .frise li { margin: 0; padding: 18px 20px; background: var(--surface); border: 1px solid var(--ligne); border-top: 4px solid var(--touche-vive); border-radius: 12px; }
 .frise h3 { font-size: 1.1rem; margin: 0 0 .4em; }
 .frise p { margin: 0; color: var(--encre-2); font-size: .97rem; }
@@ -549,6 +555,8 @@ dl.horaires dd { margin: 0; font-variant-numeric: tabular-nums; text-align: righ
 dl.horaires .ferme dt, dl.horaires .ferme dd { color: var(--encre-3); font-weight: 400; }
 dl.horaires .aujourdhui { background: var(--accent-pale); margin-inline: -10px; padding-inline: 10px; border-radius: 8px; border-bottom-color: transparent; }
 
+@media (max-width: 360px) { dl.horaires dt { min-width: 0; } dl.horaires div { gap: 10px; } }
+dl.horaires + .note, dl.horaires + .coordonnees { margin-top: 14px; }
 dl.horaires .mention-jour { display: block; font-size: .85em; font-weight: 400; color: var(--encre-2); }
 
 .urgences { list-style: none; margin: 0 0 24px; padding: 0; display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 12px; }

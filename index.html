@@ -67,7 +67,7 @@ description: "Chanterelle (Cantal), village perché du Cézallier et pays natal 
           <h2 id="titre-infos">Infos &amp; Alertes</h2>
           <p>Les derniers avis de la mairie.</p>
         </div>
-        <a class="lien-fleche" href="{{ '/infos-alertes/' | relative_url }}">Tous les avis{% include icone.html nom="fleche" %}</a>
+        <a class="lien-fleche" href="{{ '/infos-alertes/' | relative_url }}">Tous les <span class="sans-retour">avis{% include icone.html nom="fleche" %}</span></a>
       </div>
       {%- if site.data.infos_alertes.size > 0 %}
       <div class="liste-avis">
@@ -88,7 +88,7 @@ description: "Chanterelle (Cantal), village perché du Cézallier et pays natal 
       </div>
       {% include horaires.html %}
       <p class="note">Le secrétariat de mairie est ouvert au public le jeudi, le matin et l'après-midi.</p>
-      <a class="lien-fleche" href="{{ '/mairie/' | relative_url }}">La mairie et vos démarches{% include icone.html nom="fleche" %}</a>
+      <a class="lien-fleche" href="{{ '/mairie/' | relative_url }}">La mairie et vos <span class="sans-retour">démarches{% include icone.html nom="fleche" %}</span></a>
     </aside>
   </div>
 </section>
@@ -105,7 +105,7 @@ description: "Chanterelle (Cantal), village perché du Cézallier et pays natal 
         <h2 id="titre-agenda">À ne pas manquer</h2>
         <p>Les prochains rendez-vous de la commune et des associations.</p>
       </div>
-      <a class="lien-fleche" href="{{ '/vie-locale/' | relative_url }}#agenda">Tous les rendez-vous{% include icone.html nom="fleche" %}</a>
+      <a class="lien-fleche" href="{{ '/vie-locale/' | relative_url }}#agenda">Tous les <span class="sans-retour">rendez-vous{% include icone.html nom="fleche" %}</span></a>
     </div>
     {% include agenda.html limite=6 %}
   </div>
@@ -119,14 +119,14 @@ description: "Chanterelle (Cantal), village perché du Cézallier et pays natal 
         <h2 id="titre-decouvrir">Découvrir Chanterelle</h2>
         <p>Une église qui se voit de loin, une rivière au fond de sa vallée boisée et des chemins ouverts sur les volcans.</p>
       </div>
-      <a class="lien-fleche" href="{{ '/decouvrir/' | relative_url }}">La commune et son patrimoine{% include icone.html nom="fleche" %}</a>
+      <a class="lien-fleche" href="{{ '/decouvrir/' | relative_url }}">La commune et son <span class="sans-retour">patrimoine{% include icone.html nom="fleche" %}</span></a>
     </div>
     <div class="grille-cartes">
       <article class="carte carte-article">
         <div class="carte-article-corps">
           <p class="surtitre">Au cœur du bourg</p>
           <h3><a class="lien-etendu" href="{{ '/decouvrir/' | relative_url }}#eglise">L'église Saint-Fabien</a></h3>
-          <p>Les habitants l'ont construite au XIX<sup>e</sup> siècle, à la place d'une chapelle en ruine devenue trop petite pour le village.</p>
+          <p>Les habitants l'ont construite au XIX<sup>e</sup>&nbsp;siècle, à la place d'une chapelle en ruine devenue trop petite pour le village.</p>
         </div>
       </article>
       <article class="carte carte-article">
@@ -151,9 +151,9 @@ description: "Chanterelle (Cantal), village perché du Cézallier et pays natal 
   <div class="conteneur monier">
     <div>
       <p class="surtitre">L'enfant du pays</p>
-      <h2 id="titre-monier">Albert Monier, «&nbsp;le photographe de Chanterelle&nbsp;»</h2>
+      <h2 id="titre-monier">Albert Monier, <span class="monier-surnom">«&nbsp;le photographe de Chanterelle&nbsp;»</span></h2>
       <p>Il est né en 1915 au hameau de Savignat, dans une famille de paysans. Ses photographies en noir et blanc de Paris, de l'Auvergne et du Maroc ont fait le tour du monde, sur des cartes postales et des posters. C'est Georges Pompidou, né tout près, à Montboudif, qui l'appelait ainsi.</p>
-      <p><a class="lien-fleche" href="{{ '/decouvrir/' | relative_url }}#albert-monier">Son histoire et ses expositions{% include icone.html nom="fleche" %}</a></p>
+      <p><a class="lien-fleche" href="{{ '/decouvrir/' | relative_url }}#albert-monier">Son histoire et ses <span class="sans-retour">expositions{% include icone.html nom="fleche" %}</span></a></p>
     </div>
     <ul class="monier-chiffres" aria-label="Albert Monier en chiffres">
       <li><span class="monier-chiffre">1934</span><span>son premier appareil photo, à 18&nbsp;ans</span></li>
@@ -170,7 +170,7 @@ description: "Chanterelle (Cantal), village perché du Cézallier et pays natal 
         <h2 id="titre-elus">Vos élus</h2>
         <p>La maire et son adjointe, en fonction depuis mars 2026.</p>
       </div>
-      <a class="lien-fleche" href="{{ '/conseil-municipal/' | relative_url }}">Le conseil municipal{% include icone.html nom="fleche" %}</a>
+      <a class="lien-fleche" href="{{ '/conseil-municipal/' | relative_url }}">Le conseil <span class="sans-retour">municipal{% include icone.html nom="fleche" %}</span></a>
     </div>
     {%- assign e = site.data.elus %}
     <div class="grille-2">

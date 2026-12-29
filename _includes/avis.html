@@ -29,7 +29,7 @@
   <p class="avis-actions"><a class="bouton bouton--pdf" href="{{ lien_pdf }}" target="_blank" rel="noopener">{% include icone.html nom="document" %}Ouvrir l'avis (PDF)<span class="visuellement-cache">, {{ titre }}, nouvel onglet</span></a></p>
   {%- endif %}
   {%- if it.lien and include.compact != true %}
-  <p class="avis-actions"><a class="lien-fleche" href="{{ it.lien | relative_url }}">{{ it.lien_texte }}{% include icone.html nom="fleche" %}</a></p>
+  <p class="avis-actions"><a class="lien-fleche" href="{{ it.lien | relative_url }}">{% assign mots = it.lien_texte | split: " " %}{% for mot in mots %}{% if forloop.last %}<span class="sans-retour">{{ mot }}{% include icone.html nom="fleche" %}</span>{% else %}{{ mot }} {% endif %}{% endfor %}</a></p>
   {%- endif %}
   {%- if it.texte %}{% unless include.compact %}
   <details class="avis-texte">
